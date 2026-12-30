@@ -19,6 +19,7 @@ Ellipsoids are widely used in design because they combine structural efficiency,
 - **Symmetrical lofting:** Other face profiles are transformed into rounded solids through a sequence of profile loops.
 - **Adjustable smoothness:** Control the number of profile loops to refine the resulting shape.
 - **Height control:** Adjust the total extrusion height while preserving the selected profile width.
+- **Multiple islands:** Creates cutouts (holes) using parallel edge offsets instead of centroid scaling, closing each arm or split island at its own reduction ridge or collapse point.
 - **Geometry integration:** Generated geometry is added to the active IngeTrazo document.
 - **Face attributes:** Preserves available face attributes during geometry generation.
 - **History integration:** Supports IngeTrazo's undo/redo workflow.
